@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 const PACKAGES = [
   {
     id: 'starter',
-    image: '/packages/starter-pack.png',
+    image: '/starter-pack.png',
     priceTsh: 'TZS 45,000',
     sw: {
       name: 'Kifurushi cha Mwanzo',
@@ -16,7 +16,7 @@ const PACKAGES = [
   },
   {
     id: 'professional',
-    image: '/packages/professional-pack.png',
+    image: '/professional-pack.png',
     priceTsh: 'TZS 85,000',
     sw: {
       name: 'Kifurushi cha Kitaalamu',
@@ -29,7 +29,7 @@ const PACKAGES = [
   },
   {
     id: 'master',
-    image: '/packages/master-pack.png',
+    image: '/master-pack.png',
     priceTsh: 'TZS 140,000',
     sw: {
       name: 'Kifurushi cha Bingwa',
@@ -42,7 +42,7 @@ const PACKAGES = [
   },
   {
     id: 'laptop',
-    image: '/packages/computer-laptop-guide.png',
+    image: '/computer-laptop-guide.png',
     priceTsh: 'TZS 95,000',
     sw: {
       name: 'Mwongozo wa Kompyuta & Laptop',
@@ -55,7 +55,7 @@ const PACKAGES = [
   },
   {
     id: 'bundle',
-    image: '/packages/complete-bundle.png',
+    image: '/complete-bundle.png',
     priceTsh: 'TZS 250,000',
     sw: {
       name: 'Kifurushi Kamili (Bundle)',
